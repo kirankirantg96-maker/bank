@@ -1,0 +1,29 @@
+ 
+Problem Statement: Bank customer details 
+
+1. Introduction
+The Bank Customer Management System (BCMS) is a centralized digital repository designed to store, manage, and retrieve comprehensive profile information for bank clients. This system serves as the primary interface for bank staff (Clerks, Managers, and Compliance Officers) to interact with customer data throughout the banking lifecycle, from onboarding to account closure.
+
+2. Purpose
+The primary purpose of this system is to:
+Centralize Data: Eliminate fragmented customer information across different branches.
+Ensure Compliance: Meet legal requirements for Know Your Customer (KYC) and Anti-Money Laundering (AML) protocols.
+Enhance Security: Protect sensitive Personal Identifiable Information (PII) from unauthorized access.
+Improve Efficiency: Provide bank staff with a high-speed search and update mechanism to improve customer service.
+
+3. Scope
+ Creation of customer profiles, digital document storage (ID proofs), contact detail management, and linking customer IDs to specific bank accounts (Savings, Loans, etc.).
+
+4.Functional Requirements
+These define what the system must do to support banking operations.
+Customer Registration (Onboarding): The system shall allow bank employees to create a new customer profile.
+Profile Retrieval & Search: Users must be able to find customers using unique identifiers (Customer ID, SSN/National ID) or partial names.
+Detail Modification: Authorized users must be able to update contact information (address, phone, email) without altering immutable data (like Date of Birth).
+KYC Document Management: The system must support the uploading and storage of digital identity verification documents.
+Account Linking: The system shall display all financial accounts (Savings, Checking, Loans) associated with a single customer ID.
+
+5.Non-Functional Requirements
+These define the quality attributes of the system.
+Security: Data must be encrypted at rest and in transit using AES-256 or equivalent standards.
+Auditability: Every change to a customer record must be logged with a timestamp and the User ID of the person making the change.
+Availability: The customer database must be accessible 99.9% of the time during banking hours.
